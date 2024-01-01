@@ -1,0 +1,45 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  fill="none"
+  width="48"
+  height="48"
+  viewBox="0 0 12 12"
+>
+  <style>
+    @keyframes bar-animation-filter {
+      0% {
+        filter: hue-rotate(0deg);
+      }
+      50% {
+        filter: hue-rotate(180deg);
+      }
+      100% {
+        filter: hue-rotate(0deg);
+      }
+    }
+
+    .bar-animation {
+      animation: bar-animation-filter 10s infinite ease-in-out;
+    }
+
+    @media (prefers-color-scheme: light) {
+      .bar {
+        fill: hsl(195deg 100% 50%);
+      }
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .bar {
+        fill: hsl(15deg 100% 50%);
+      }
+    }
+  </style>
+
+  <g id="logo--padding">
+    <rect class="bar bar-animation" x="1" y="1" width="4" height="2" />
+    <rect class="bar bar-animation" x="7" y="1" width="4" height="2" />
+    <rect class="bar bar-animation" x="1" y="5" width="2" height="6" />
+    <rect class="bar bar-animation" x="5" y="5" width="2" height="4" />
+    <rect class="bar bar-animation" x="9" y="5" width="2" height="6" />
+  </g>
+</svg>
